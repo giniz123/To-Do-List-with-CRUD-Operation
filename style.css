@@ -1,0 +1,82 @@
+body {
+  font-family: sans-serif;
+  background: #e5e5e5;
+  /* border: 1px solid black; */
+  height: 100%;
+  margin-top: 6rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 300px;
+  height: 500px;
+  border: 5px solid #abcea1;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fff;
+  overflow-y: scroll;
+}
+.app::-webkit-scrollbar {
+  display: none;
+}
+
+#add-new {
+  margin-top: 1rem;
+  background: rgba(171, 206, 161, 0.35);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#add-new > span:last-child {
+  background: #abcea1;
+}
+
+#add-new > span:last-child > i {
+  font-weight: bolder;
+}
+
+h5 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 1rem 0;
+}
+
+#tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#tasks > div {
+  background: rgba(153, 173, 147, 0.315);
+  padding: 10px 10px;
+  border: 5px solid #abcea1;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+#tasks > div > span:nth-child(2) {
+  color: grey;
+  margin-bottom: 6px;
+}
+
+#tasks .options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.options > span:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: all 0.2s;
+}

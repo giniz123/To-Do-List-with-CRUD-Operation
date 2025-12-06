@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap cdn above-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>TO-DO List</title>
+  </head>
+  <body>
+    <div class="app">
+      <h4>TO-DO App</h4>
+      <div id="add-new" data-bs-toggle="modal" data-bs-target="#form">
+        <span>Add New Text</span>
+        <span>
+          <i class="fa-solid fa-plus"></i>
+        </span>
+      </div>
+      <h5>Tasks</h5>
+
+      <!-- Bootstrap Modal Starts -->
+
+      <!-- Modal -->
+      <form
+        class="modal fade"
+        id="form"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">
+                Add New Task
+              </h1>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <!-- Task title -->
+              <label for="text-input">Task Title</label>
+              <input class="form-control" type="text" id="text-input" />
+              <div class="text-input-msg"></div>
+              <br />
+
+              <!-- date title -->
+              <label for="date-input">Select Date</label>
+              <input class="form-control" type="date" id="date-input" /><br />
+
+              <!-- description -->
+              <label for="textarea-input">Description</label>
+              <textarea
+                class="form-control"
+                name=""
+                id="textarea-input"
+                rows="5"
+                cols="30"
+              ></textarea>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+              <button type="submit" id="add" class="btn btn-primary">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <!-- Bootstrap Modal ends -->
+
+      <div id="tasks">
+        <div>
+          <span>Task 1</span>
+          <span>19/01/2022</span>
+          <p>Description what to do</p>
+          <div class="options">
+            <span
+              ><i
+                onClick="updateTask(this)"
+                data-bs-toggle="modal"
+                data-bs-target="#form"
+                class="fa-solid fa-pen-to-square"
+              ></i
+            ></span>
+            <span
+              ><i onClick="deleteTask(this)" class="fa-solid fa-trash-can"></i
+            ></span>
+          </div>
+        </div>
+        <div>
+          <span>Task 2</span>
+          <span>19/01/2022</span>
+          <p>Description what to do</p>
+          <div class="options">
+            <span
+              ><i
+                onClick="updateTask(this)"
+                data-bs-toggle="modal"
+                data-bs-target="#form"
+                class="fa-solid fa-pen-to-square"
+              ></i
+            ></span>
+            <span
+              ><i onClick="deleteTask(this)" class="fa-solid fa-trash-can"></i
+            ></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
